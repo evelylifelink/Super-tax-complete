@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Super Task Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <style>
+        :root {
+            --font-family: 'Poppins', sans-serif;
+            --primary-color: #FFD700;
+            --secondary-color: #FFA500;
+            --background-dark: #000000;
+            --surface-dark: #1a1a1a;
+            --text-primary-dark: #FFFFFF;
+            --text-secondary-dark: #CCCCCC;
+            --border-dark: #333333;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: var(--font-family); 
+            background-color: var(--background-dark); 
+            color: var(--text-primary-dark); 
+        }
+        #app { 
+            max-width: 500px; 
+            margin: 0 auto; 
+            padding: 20px 15px; 
+        }
+        .action-btn { 
+            padding: 12px 20px; 
+            font-size: 1.1rem; 
+            font-weight: 600; 
+            color: #000; 
+            border: none; 
+            border-radius: 10px; 
+            cursor: pointer; 
+            background: linear-gradient(45deg, var(--primary-color), var(--secondary-color)); 
+            text-decoration: none;
+            display: block;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+        .action-btn:hover {
+            transform: scale(1.03);
+        }
+        .task-guide-container {
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        }
+        .guide-title {
+            text-align: center;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            text-shadow: 0 0 10px var(--primary-color);
+        }
+        .guide-divider {
+            border: 0;
+            height: 1px;
+            background-image: linear-gradient(to right, transparent, var(--primary-color), transparent);
+            margin-bottom: 25px;
+        }
+        .step-item {
+            margin-bottom: 30px;
+        }
+        .step-item p {
+            font-size: 1rem;
+            color: var(--text-secondary-dark);
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+        .step-item p strong {
+            color: var(--text-primary-dark);
+            font-weight: 600;
+        }
+        .step-item p b {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+        .step-image {
+            width: 100%;
+            border-radius: 10px;
+            border: 2px solid var(--border-dark);
+            display: block;
+        }
+        .guide-footer p {
+            text-align: center;
+            margin-top: 15px;
+        }
+        .guide-footer .highlight {
+            color: var(--primary-color);
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        .guide-footer .powered-by {
+            font-size: 0.9rem;
+            color: var(--text-secondary-dark);
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div id="app">
+        <div class="task-guide-container">
+
+            <h2 class="guide-title">🌟 সুপার টাস্ক কিভাবে কমপ্লিট করবেন 🌟</h2>
+            <hr class="guide-divider">
+
+            <a href="#" class="action-btn" style="margin-bottom: 30px;">
+                <i class="fas fa-external-link-alt"></i> কাজের লিংকে যান
+            </a>
+
+            <div class="steps-container">
+
+                <div class="step-item">
+                    <p><strong>ধাপ ১️⃣:</strong> প্রথমে নিচে দেওয়া টাস্কের লিংকে যান এবং <b>Start</b> বাটনে ক্লিক করুন।</p>
+                    <img src="https://via.placeholder.com/400x250/1a1a1a/FFD700?text=ধাপ+১+এর+ছবি" alt="Step 1 Screenshot" class="step-image">
+                </div>
+
+                <div class="step-item">
+                    <p><strong>ধাপ ২️⃣:</strong> স্টার্ট করার পর নিচে একটি <b>Task</b> নামে বাটন পাবেন। সেখানে ক্লিক করুন।</p>
+                    <img src="https://via.placeholder.com/400x250/1a1a1a/FFD700?text=ধাপ+২+এর+ছবি" alt="Step 2 Screenshot" class="step-image">
+                </div>
+
+                <div class="step-item">
+                    <p><strong>ধাপ ৩️⃣:</strong> এখন টাস্ক থেকে <b>TikTok</b> অপশনটি সিলেক্ট করুন। সিলেক্ট করলে একটি নোটিশ আসবে, সেখানে নিচে <b>Attach Account</b> বাটন পাবেন — তাতে ক্লিক করুন।</p>
+                    <img src="https://via.placeholder.com/400x250/1a1a1a/FFD700?text=ধাপ+৩+এর+ছবি" alt="Step 3 Screenshot" class="step-image">
+                </div>
+
+                <div class="step-item">
+                    <p><strong>ধাপ ৪️⃣:</strong> ক্লিক করলে আপনাকে একটি নতুন পেজে নিয়ে যাবে। সেখানে <b>Manage Account</b> এ ক্লিক করুন। এরপর <b>TikTok</b> সিলেক্ট করুন, তারপর <b>Add Account</b> এ ক্লিক করুন।</p>
+                    <img src="https://via.placeholder.com/400x250/1a1a1a/FFD700?text=ধাপ+৪+এর+ছবি" alt="Step 4 Screenshot" class="step-image">
+                </div>
+
+                <div class="step-item">
+                    <p><strong>ধাপ ৫️⃣:</strong> আপনার TikTok এর ইউজারনেম কপি করে এনে সেখানে পেস্ট করুন এবং <b>Add Account</b> এ ক্লিক করুন।</p>
+                    <img src="https://via.placeholder.com/400x250/1a1a1a/FFD700?text=ধাপ+৫+এর+ছবি" alt="Step 5 Screenshot" class="step-image">
+                </div>
+
+                <div class="step-item">
+                    <p><strong>ধাপ ৬️⃣:</strong> পেজটি বন্ধ করে আবার ব্যাক করুন এবং আবার <b>Task</b> অপশনে ক্লিক করুন। তারপর আবার TikTok সিলেক্ট করুন, এবার আপনি যেই ইউজারনেমটি এড করেছেন সেটি সিলেক্ট করুন।</p>
+                    <img src="https://via.placeholder.com/400x250/1a1a1a/FFD700?text=ধাপ+৬+এর+ছবি" alt="Step 6 Screenshot" class="step-image">
+                </div>
+                
+                <div class="step-item">
+                    <p><strong>ধাপ ৭️⃣:</strong> এখন আপনাকে টাস্ক দেওয়া হবে — যেমন ফলো বা লাইক। নির্দেশ অনুযায়ী কাজ করুন (ফলো বা লাইক দিন)। কাজ শেষ হলে ব্যাক করে এসে <b>Complete</b> বাটনে ক্লিক করুন।</p>
+                    <img src="https://via.placeholder.com/400x250/1a1a1a/FFD700?text=ধাপ+৭+এর+ছবি" alt="Step 7 Screenshot" class="step-image">
+                </div>
+
+                <div class="step-item">
+                    <p><strong>ধাপ ৮️⃣:</strong> দুই থেকে তিনটি টাস্ক এভাবে কমপ্লিট করুন। কিছুক্ষণ পর দেখবেন আপনার অ্যাকাউন্টে <b>"Thank You for Completing Task"</b> নামে একটি মেসেজ আসবে এবং ব্যালেন্স যুক্ত হবে।</p>
+                    <img src="https://via.placeholder.com/400x250/1a1a1a/FFD700?text=ধাপ+৮+এর+ছবি" alt="Step 8 Screenshot" class="step-image">
+                </div>
+
+                <div class="step-item">
+                    <p><strong>ধাপ ৯️⃣:</strong> আপনি যখন স্টার্ট দিয়েছিলেন এবং টাস্ক কমপ্লিট করেছেন — এই দুটি অবস্থার স্ক্রিনশট নিন। যদি আগে টাস্ক করে থাকেন তাহলে এই টাস্কটি করবেন না।</p>
+                    <img src="https://via.placeholder.com/400x250/1a1a1a/FFD700?text=ধাপ+৯+এর+ছবি" alt="Step 9 Screenshot" class="step-image">
+                </div>
+
+                <div class="step-item" style="margin-bottom: 0;">
+                    <p><strong>ধাপ 🔟:</strong> এখন সেই দুটি স্ক্রিনশট আমাদের সাপোর্টে জমা দিন এবং <b>Submit</b> করুন। এডমিন যাচাই করে আপনার অ্যাকাউন্ট <b>Approve</b> করবে এবং আপনার টাস্ক কমপ্লিট হয়ে যাবে।</p>
+                    <img src="https://via.placeholder.com/400x250/1a1a1a/FFD700?text=ধাপ+১০+এর+ছবি" alt="Step 10 Screenshot" class="step-image">
+                </div>
+
+            </div>
+
+            <hr class="guide-divider" style="margin-top: 30px;">
+            <div class="guide-footer">
+                <p class="highlight">💎 ইনশাআল্লাহ সঠিকভাবে কাজ করলে আপনি টাস্ক বোনাস পাবেন 💰</p>
+                <p class="powered-by">🌸 Powered by <b>Gold Coin Earn Official</b> 🌸</p>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>
